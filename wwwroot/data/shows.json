@@ -1,0 +1,71 @@
+[
+  {
+    "Show": "USA Card Show",
+    "Location": "Marin Center, San Rafael",
+    "Date": "2026-11-21",
+    "EndDate": "2026-11-22",
+    "Tables": 100,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Admission",
+      "Free Parking"
+    ],
+    "vendorLink": null,
+    "ticketLink": null
+  },
+  {
+    "Show": "USA Card Show",
+    "Location": "SD Convention Center, San Diego",
+    "Date": "2026-12-12",
+    "EndDate": "2026-12-13",
+    "Tables": 500,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [],
+    "vendorLink": null,
+    "ticketLink": null
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Doubletree by Hilton Hotel Buena Park",
+    "Date": "2026-11-12",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Admission",
+      "Free Parking"
+    ],
+    "vendorLink": null,
+    "ticketLink": null
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Brookhurst Community Center Anaheim",
+    "Date": "2026-11-20",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "TCG",
+      "Collectibles",
+      "NO Sports"
+    ],
+    "Tags": [
+      "Free Admission",
+      "Free Parking"
+    ],
+    "vendorLink": null,
+    "ticketLink": null
+  }
+]

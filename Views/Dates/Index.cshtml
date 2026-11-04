@@ -1,0 +1,143 @@
+@model USACardShow.Models.DatesViewModel
+@{
+    ViewData["Title"] = "Dates";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+            <h1 class="bHeader">Our upcoming shows</h1>
+            <div class="accordion dates-accordion" id="datesAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingUSA">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUSA" aria-expanded="false" aria-controls="collapseUSA">
+                            <img src="~/images/USACardShow_Final.svg" alt="USA Card Show Logo" class="accordionLogo" loading="lazy" />
+                        </button>
+                    </h2>
+                    <div id="collapseUSA" class="accordion-collapse collapse" aria-labelledby="headingUSA">
+                        <div class="accordion-body">
+                            @if (Model.UsaShows.Count == 0)
+                            {
+                                <div class="show-date-entry">TBA</div>
+                            }
+                            @foreach (var show in Model.UsaShows)
+                            {
+                                <div class="show-date-entry">
+                                    <p class="show-date-title">
+                                        @show.Date.ToString("MMMM d")@if (show.EndDate.HasValue){<span>&ndash;@show.EndDate.Value.Day</span>}<span>, @show.Date.Year</span><br />
+                                        <span class="badge-row">
+                                            <span class="table-badge">@show.Tables Tables</span>
+                                            @foreach (var tag in show.Tags)
+                                            {
+                                                <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
+                                            }
+                                        </span>
+                                    </p>
+                                    <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOC">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOC" aria-expanded="false" aria-controls="collapseOC">
+                            <img src="~/images/OC _CARD_SHOW_LOGO.png" alt="OC Card Show Logo" class="accordionLogo" loading="lazy" />
+                        </button>
+                    </h2>
+                    <div id="collapseOC" class="accordion-collapse collapse" aria-labelledby="headingOC">
+                        <div class="accordion-body">
+                            @if (Model.OcShows.Count == 0)
+                            {
+                                <div class="show-date-entry">TBA</div>
+                            }
+                            @foreach (var show in Model.OcShows)
+                            {
+                                <div class="show-date-entry">
+                                    <p class="show-date-title">
+                                        @show.Date.ToString("MMMM d")@if (show.EndDate.HasValue){<span>&ndash;@show.EndDate.Value.Day</span>}<span>, @show.Date.Year</span><br />
+                                        <span class="badge-row">
+                                            <span class="table-badge">@show.Tables Tables</span>
+                                            @foreach (var tag in show.Tags)
+                                            {
+                                                <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
+                                            }
+                                        </span>
+                                    </p>
+                                    <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSD">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSD" aria-expanded="false" aria-controls="collapseSD">
+                            <img src="~/images/SDCardShow_Final.png" alt="SD Card Show Logo" class="accordionLogo" loading="lazy" />
+                        </button>
+                    </h2>
+                    <div id="collapseSD" class="accordion-collapse collapse" aria-labelledby="headingSD">
+                        <div class="accordion-body">
+                            @if (Model.SdShows.Count == 0)
+                            {
+                                <div class="show-date-entry">TBA</div>
+                            }
+                            @foreach (var show in Model.SdShows)
+                            {
+                                <div class="show-date-entry">
+                                    <p class="show-date-title">
+                                        @show.Date.ToString("MMMM d")@if (show.EndDate.HasValue){<span>&ndash;@show.EndDate.Value.Day</span>}<span>, @show.Date.Year</span><br />
+                                        <span class="badge-row">
+                                            <span class="table-badge">@show.Tables Tables</span>
+                                            @foreach (var tag in show.Tags)
+                                            {
+                                                <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
+                                            }
+                                        </span>
+                                    </p>
+                                    <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingPortland">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePortland" aria-expanded="false" aria-controls="collapsePortland">
+                            <img src="~/images/PortlandCardshow_Final.png" alt="Portland Card Show Logo" class="accordionLogo" loading="lazy" />
+                        </button>
+                    </h2>
+                    <div id="collapsePortland" class="accordion-collapse collapse" aria-labelledby="headingPortland">
+                        <div class="accordion-body">
+                            @if (Model.PortlandShows.Count == 0)
+                            {
+                                <div class="show-date-entry">TBA</div>
+                            }
+                            @foreach (var show in Model.PortlandShows)
+                            {
+                                <div class="show-date-entry">
+                                    <p class="show-date-title">
+                                        @show.Date.ToString("MMMM d")@if (show.EndDate.HasValue){<span>&ndash;@show.EndDate.Value.Day</span>}<span>, @show.Date.Year</span><br />
+                                        <span class="badge-row">
+                                            <span class="table-badge">@show.Tables Tables</span>
+                                            @foreach (var tag in show.Tags)
+                                            {
+                                                <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
+                                            }
+                                        </span>
+                                    </p>
+                                    <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="dates-note">We're constantly adding shows, so please be on the lookout!</p>
+        </div>
+    </div>
+</div>
+

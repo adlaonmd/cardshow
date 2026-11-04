@@ -24,12 +24,6 @@ public class HomeController : Controller
         return View();
     }
 
-    [Route("dates")]
-    public IActionResult Dates()
-    {
-        return View();
-    }
-
     [Route("tickets")]
     public IActionResult Tickets()
     {
