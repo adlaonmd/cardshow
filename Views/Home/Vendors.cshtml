@@ -1,0 +1,47 @@
+@model USACardShow.Views.Home.Pages.VendorsModel
+@{
+    ViewData["Title"] = "Vendors";
+}
+
+<div class="container">
+    <div class="row">
+        <div class="d-none d-md-block col-md-6 d-flex">
+            <picture>
+                <source srcset="~/images/vendor_page.webp" type="image/webp" />
+                <img    class="img-fluid"
+                        src="~/images/vendor_page.jpg"
+                        alt="Vendor selling"
+                        loading="lazy"
+                        />
+            </picture>
+        </div>
+        <div class="col-12 col-md-6 content-side">
+
+                <h1 class="top-heading">
+                    Interest Form And Tables<br />
+                    Can Be Found Below
+                </h1>
+
+                <h2 class="main-heading">
+                    Book Your Table
+                </h2>
+
+                <a href="https://usacardshow.carrd.co/" target="_blank" class="apply-btn text-decoration-none">
+                    Apply Now
+                </a>
+        </div>
+
+        <div class="d-block d-md-none col-12 d-flex">
+            <picture>
+                <source srcset="~/images/vendor_page.webp" type="image/webp" />
+                <img    class="img-fluid"
+                        src="~/images/vendor_page.jpg"
+                        alt="Vendor selling"
+                        />
+            </picture>
+        </div>
+
+    </div>
+</div>
+
+
