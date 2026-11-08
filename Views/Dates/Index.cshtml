@@ -34,6 +34,20 @@
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                    @if (!string.IsNullOrEmpty(show.ticketLink))
+                                    {
+                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                    }
+                                    else
+                                    {
+                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
+                                    }
+                                    @if (!string.IsNullOrEmpty(show.vendorLink))
+                                    {
+                                        <div>
+                                            <a href="@show.vendorLink" target="_blank"><small>Vendor? Secure your table here</small></a>
+                                        </div>
+                                    }
                                 </div>
                             }
                         </div>
@@ -66,6 +80,20 @@
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                    @if (!string.IsNullOrEmpty(show.ticketLink))
+                                    {
+                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                    }
+                                    else
+                                    {
+                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
+                                    }
+                                     @if (!string.IsNullOrEmpty(show.vendorLink))
+                                     {
+                                         <div>
+                                             <a href="@show.vendorLink" target="_blank"><small>Vendor? Secure your table here</small></a>
+                                         </div>
+                                     }
                                 </div>
                             }
                         </div>
@@ -98,6 +126,20 @@
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                    @if (!string.IsNullOrEmpty(show.ticketLink))
+                                    {
+                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                    }
+                                    else
+                                    {
+                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
+                                    }
+                                     @if (!string.IsNullOrEmpty(show.vendorLink))
+                                     {
+                                         <div>
+                                             <a href="@show.vendorLink" target="_blank"><small>Vendor? Secure your table here</small></a>
+                                         </div>
+                                     }
                                 </div>
                             }
                         </div>
@@ -130,6 +172,20 @@
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
+                                    @if (!string.IsNullOrEmpty(show.ticketLink))
+                                    {
+                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                    }
+                                    else
+                                    {
+                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
+                                    }
+                                     @if (!string.IsNullOrEmpty(show.vendorLink))
+                                     {
+                                         <div>
+                                             <a href="@show.vendorLink" target="_blank"><small>Vendor? Secure your table here</small></a>
+                                         </div>
+                                     }
                                 </div>
                             }
                         </div>

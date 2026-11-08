@@ -11,4 +11,5 @@ public class ShowModel
     public List<string> Tags { get; set; } = new();
     public string vendorLink { get; set; } = string.Empty;
     public string ticketLink { get; set; } = string.Empty;
+    public float ticketFee { get; set; }
 }

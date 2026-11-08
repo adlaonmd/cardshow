@@ -1,24 +1,6 @@
 [
   {
     "Show": "USA Card Show",
-    "Location": "Marin Center, San Rafael",
-    "Date": "2026-11-21",
-    "EndDate": "2026-11-22",
-    "Tables": 100,
-    "Type": [
-      "Sports",
-      "TCG",
-      "Collectibles"
-    ],
-    "Tags": [
-      "Free Admission",
-      "Free Parking"
-    ],
-    "vendorLink": null,
-    "ticketLink": null
-  },
-  {
-    "Show": "USA Card Show",
     "Location": "SD Convention Center, San Diego",
     "Date": "2026-12-12",
     "EndDate": "2026-12-13",
@@ -29,8 +11,9 @@
       "Collectibles"
     ],
     "Tags": [],
-    "vendorLink": null,
-    "ticketLink": null
+    "vendorLink": "https://www.tickettailor.com/events/usacardshowpinnaclecollective/2328064",
+    "ticketLink": null,
+    "ticketFee": 0
   },
   {
     "Show": "OC Card Show",
@@ -44,11 +27,11 @@
       "Collectibles"
     ],
     "Tags": [
-      "Free Admission",
       "Free Parking"
     ],
-    "vendorLink": null,
-    "ticketLink": null
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/MixedShowNovember12thThursdayOCCardShow",
+    "ticketLink": null,
+    "ticketFee": 0
   },
   {
     "Show": "OC Card Show",
@@ -62,10 +45,186 @@
       "NO Sports"
     ],
     "Tags": [
-      "Free Admission",
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/TCGONLYNovember20thFridayOCCardShow",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Hangar Building, OC Fair & Event Center Costa Mesa",
+    "Date": "2026-11-28",
+    "EndDate": "2026-11-29",
+    "Tables": 250,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/November28th29thOCCardShowMIXED",
+    "ticketLink": "https://www.tickettailor.com/events/occardshow?venue=OC+Fair+and+Event+Center+Hangar+Building",
+    "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Costa Mesa Building, OC Fair & Event Center Costa Mesa",
+    "Date": "2027-01-02",
+    "EndDate": "2027-01-03",
+    "Tables": 350,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/January2nd3rdOCCardShowMIXED",
+    "ticketLink": "https://www.tickettailor.com/events/occardshow?venue=OC+Fair+and+Event+Center+Costa+Mesa+Building",
+    "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Doubletree by Hilton Hotel Buena Park",
+    "Date": "2027-01-07",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/TCGONLYJanuary7thOCCardShow",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2026-12-19",
+    "EndDate": "2026-12-20",
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/December19thAnd20thSDCardShowMIXED",
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2026-12-27",
+    "EndDate": null,
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/December27thSDCardShowMIXED",
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2027-01-23",
+    "EndDate": "2027-01-24",
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/January23rdAndJanuary24thSDCardShowMIXED",
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2027-02-21",
+    "EndDate": null,
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/February21stSDCardShowMIXED",
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Bing Crosby Hall - Del Mar Fairgrounds",
+    "Date": "2027-03-06",
+    "EndDate": "2027-03-07",
+    "Tables": 350,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/March6thAndMarch7thSDCardShowMIXED",
+    "ticketLink": "https://www.tickettailor.com/events/sdcardshow",
+    "ticketFee": 0
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2027-03-26",
+    "EndDate": "2027-03-27",
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/March26thAndMarch27thSDCardShowMIXED",
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "Portland Card Show",
+    "Location": "Doubletree by Hilton Hotel Portland",
+    "Date": "2026-11-21",
+    "EndDate": null,
+    "Tables": 150,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
       "Free Parking"
     ],
     "vendorLink": null,
-    "ticketLink": null
+    "ticketLink": null,
+    "ticketFee": 0
   }
 ]

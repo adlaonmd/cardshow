@@ -135,6 +135,36 @@ a.show-date-entry:hover{
   font-weight: 700;
 }
 
+.ticket-button{
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 14px;
+  border: 1px solid #198754;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ticket-button-link{
+  background-color: #198754;
+  color: #fff;
+}
+
+.ticket-button-link:hover{
+  background-color: #157347;
+  color: #fff;
+}
+
+.ticket-button-outline{
+  background-color: transparent;
+  color: #198754;
+}
+
+.ticket-button-outline:hover{
+  background-color: #198754;
+  color: #fff;
+}
+
 .dates-note{
   text-align: center;
   color: #555;
