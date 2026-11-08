@@ -27,7 +27,7 @@
     <header>
         @if (nextShow is not null)
         {
-            <a class="next-show-banner" href="/dates">
+            <a class="next-show-banner" href="@nextShow.vendorLink" target="_blank">
                 <span>NEXT SHOW: @nextShow.Show - @nextShow.Date.ToString("MMMM d, yyyy")@if (nextShow.EndDate.HasValue){<text>-@nextShow.EndDate.Value.ToString("MMMM d, yyyy")</text>} &#8594;</span>
             </a>
         }
