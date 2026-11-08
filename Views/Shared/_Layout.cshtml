@@ -1,4 +1,15 @@
-﻿<!DOCTYPE html>
+﻿@using System.Text.Json
+@using USACardShow.Models
+@inject IWebHostEnvironment Environment
+@{
+    var showsPath = System.IO.Path.Combine(Environment.WebRootPath, "data", "shows.json");
+    var shows = JsonSerializer.Deserialize<List<ShowModel>>(await System.IO.File.ReadAllTextAsync(showsPath)) ?? [];
+    var nextShow = shows
+        .Where(show => show.Date >= DateOnly.FromDateTime(DateTime.Today))
+        .OrderBy(show => show.Date)
+        .FirstOrDefault();
+}
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
@@ -14,8 +25,14 @@
 </head>
 <body>
     <header>
+        @if (nextShow is not null)
+        {
+            <a class="next-show-banner" href="/dates">
+                <span>NEXT SHOW: @nextShow.Show - @nextShow.Date.ToString("MMMM d, yyyy")@if (nextShow.EndDate.HasValue){<text>-@nextShow.EndDate.Value.ToString("MMMM d, yyyy")</text>} &#8594;</span>
+            </a>
+        }
         <nav
-            class="navbar navbar-expand-sm fixed-top"
+            class="navbar navbar-expand-sm"
         >
             <div class="navcontainer container">
                 <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
@@ -71,6 +88,7 @@
             </div>
         </nav> *@
     </header>
+    <div class="layout-content">
     @* if index page do this first *@
     @if(ViewBag.Title == "USA Card Show"){
         <div class="container-fluid banner px-0">
@@ -151,6 +169,7 @@
             </main>
         </div>
     }
+    </div>
 
     <footer class="pb-4 footer d-flex text-center">
         <div class="container">
