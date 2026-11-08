@@ -164,6 +164,11 @@ a.show-date-entry:hover{
   font-weight: 700;
 }
 
+.show-date-entry small{
+  font-size: 16px;
+  font-weight: 700;
+}
+
 .ticket-button{
   display: inline-block;
   margin-top: 8px;
