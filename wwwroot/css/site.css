@@ -493,11 +493,6 @@ a.show-date-entry:hover{
 
 /* xxl */
 @media (min-width: 1400px) {
-  
-  .banner_img{
-    height: 900px;
-  }
-
   .navh1{
     font-size: 28px;
   }
@@ -929,7 +924,7 @@ main {
 
 .container .content{
   h1{
-    font-size: 40px;;
+    font-size: 40px;
     color: #14499d;
   }
 
@@ -1022,8 +1017,7 @@ main {
             /* font-size: 40px; */
             line-height: 1.1;
             color: #000;
-            text-transform: uppercase;
-            margin-bottom: 80px;
+            margin-bottom: 1em;
             font-weight: 700;
         }
 
@@ -1031,8 +1025,7 @@ main {
             /* font-size: 70px; */
             line-height: 1;
             color: #ff0000;
-            text-transform: uppercase;
-            margin-bottom: 40px;
+            margin-bottom: .75em;
             font-weight: 700;
         }
 
