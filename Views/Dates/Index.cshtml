@@ -31,17 +31,17 @@
                                             {
                                                 <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
                                             }
+                                            @if (!string.IsNullOrEmpty(show.ticketLink))
+                                            {
+                                                <a class="ticket-badge" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                            }
+                                            else
+                                            {
+                                                <button class="ticket-badge" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission - Pay at the Door" : "Free Admission")</button>
+                                            }
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
-                                    @if (!string.IsNullOrEmpty(show.ticketLink))
-                                    {
-                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
-                                    }
-                                    else
-                                    {
-                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
-                                    }
                                     @if (!string.IsNullOrEmpty(show.vendorLink))
                                     {
                                         <div>
@@ -77,17 +77,17 @@
                                             {
                                                 <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
                                             }
+                                            @if (!string.IsNullOrEmpty(show.ticketLink))
+                                            {
+                                                <a class="ticket-badge" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                            }
+                                            else
+                                            {
+                                                <button class="ticket-badge" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission - Pay at the Door" : "Free Admission")</button>
+                                            }
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
-                                    @if (!string.IsNullOrEmpty(show.ticketLink))
-                                    {
-                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
-                                    }
-                                    else
-                                    {
-                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
-                                    }
                                      @if (!string.IsNullOrEmpty(show.vendorLink))
                                      {
                                          <div>
@@ -123,17 +123,17 @@
                                             {
                                                 <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
                                             }
+                                            @if (!string.IsNullOrEmpty(show.ticketLink))
+                                            {
+                                                <a class="ticket-badge" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                            }
+                                            else
+                                            {
+                                                <button class="ticket-badge" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission - Pay at the Door" : "Free Admission")</button>
+                                            }
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
-                                    @if (!string.IsNullOrEmpty(show.ticketLink))
-                                    {
-                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
-                                    }
-                                    else
-                                    {
-                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
-                                    }
                                      @if (!string.IsNullOrEmpty(show.vendorLink))
                                      {
                                          <div>
@@ -169,17 +169,17 @@
                                             {
                                                 <span class="@(tag == "Free Admission" ? "badge-white" : "badge-blue")">@tag</span>
                                             }
+                                            @if (!string.IsNullOrEmpty(show.ticketLink))
+                                            {
+                                                <a class="ticket-badge" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
+                                            }
+                                            else
+                                            {
+                                                <button class="ticket-badge" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission - Pay at the Door" : "Free Admission")</button>
+                                            }
                                         </span>
                                     </p>
                                     <p class="show-date-details"><strong>@show.Location</strong> &middot; @string.Join(", ", show.Type)</p>
-                                    @if (!string.IsNullOrEmpty(show.ticketLink))
-                                    {
-                                        <a class="ticket-button ticket-button-link" href="@show.ticketLink" target="_blank" rel="noopener noreferrer">Buy Your Ticket Here</a>
-                                    }
-                                    else
-                                    {
-                                        <button class="ticket-button ticket-button-outline" type="button">@(show.ticketFee > 0 ? $"${show.ticketFee:0.##} Admission" : "Free Admission")</button>
-                                    }
                                      @if (!string.IsNullOrEmpty(show.vendorLink))
                                      {
                                          <div>

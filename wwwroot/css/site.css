@@ -206,6 +206,21 @@ a.show-date-entry:hover{
   margin-top: 24px;
 }
 
+.ticket-badge {
+    border: none;
+    display: table;
+    background-color: #198754;
+    color: #FFF;
+    -webkit-text-stroke: 0;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
 .table-badge{
   display: table;
   background-color: #d41a32;
