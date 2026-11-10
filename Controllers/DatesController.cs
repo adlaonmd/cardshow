@@ -20,11 +20,13 @@ public class DatesController : Controller
 
         await using var stream = System.IO.File.OpenRead(filePath);
         var shows = await JsonSerializer.DeserializeAsync<List<ShowModel>>(stream) ?? new List<ShowModel>();
+        var currentDate = DateOnly.FromDateTime(DateTime.Today);
+        var activeShows = shows.Where(show => (show.EndDate ?? show.Date) >= currentDate);
 
-        var usaShows = shows.Where(show => show.Show == "USA Card Show").ToList();
-        var ocShows = shows.Where(show => show.Show == "OC Card Show").ToList();
-        var sdShows = shows.Where(show => show.Show == "SD Card Show").ToList();
-        var portlandShows = shows.Where(show => show.Show == "Portland Card Show").ToList();
+        var usaShows = activeShows.Where(show => show.Show == "USA Card Show").ToList();
+        var ocShows = activeShows.Where(show => show.Show == "OC Card Show").ToList();
+        var sdShows = activeShows.Where(show => show.Show == "SD Card Show").ToList();
+        var portlandShows = activeShows.Where(show => show.Show == "Portland Card Show").ToList();
 
         var model = new DatesViewModel
         {
