@@ -53,7 +53,7 @@
   },
   {
     "Show": "OC Card Show",
-    "Location": "Hangar Building, OC Fair & Event Center Costa Mesa",
+    "Location": "Costa Mesa Building, OC Fair & Event Center Costa Mesa",
     "Date": "2026-11-28",
     "EndDate": "2026-11-29",
     "Tables": 250,
@@ -64,7 +64,7 @@
     ],
     "Tags": [],
     "vendorLink": "https://www.cognitoforms.com/OCCardShow1/November28th29thOCCardShowMIXED",
-    "ticketLink": "https://www.tickettailor.com/events/occardshow?venue=OC+Fair+and+Event+Center+Hangar+Building",
+    "ticketLink": "https://www.tickettailor.com/events/occardshow",
     "ticketFee": 0
   },
   {
