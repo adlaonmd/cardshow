@@ -1,0 +1,27 @@
+<div id="newsletter-popup-backdrop" class="newsletter-popup-backdrop" hidden></div>
+<dialog id="newsletter-popup" class="newsletter-popup" aria-labelledby="newsletter-popup-title">
+    <button type="button" class="newsletter-popup__close" aria-label="Close newsletter signup">&times;</button>
+    <div id="newsletter-popup-form" class="container p-5">
+        <div class="row g-2">
+            <div class="col-12">
+                <h4 id="newsletter-popup-title">Don't hear about the show after it's over!</h4>
+                <p>Get the latest show dates, announcements and updates straight to your inbox!</p>
+            </div>
+            <div class="col-12">
+                <form id="ema_signup_popup_form" target="_blank" action="https://gem.godaddy.com/signups/subscribe/d3ea0c98b7ac447fb45258ca31211c74" accept-charset="UTF-8" method="post">
+                    <div class="mimi_field required">
+                        <input id="signup_email_popup" name="signup[email]" type="text" data-required-field="This field is required" placeholder="Your email address" />
+                    </div>
+                    <div style="background: white; font-size:1px; height: 0; overflow: hidden">
+                        <input type="text" name="fd206ffe7371e747d2bb2750671d06c0" style="font-size: 1px; width: 1px !important; height:1px !important; border:0 !important; line-height: 1px !important; padding: 0 0; min-height:1px !important;" />
+                        <input class="checkbox" type="checkbox" name="beacon" />
+                    </div>
+                    <div class="mimi_field">
+                        <input type="submit" class="submit" value="Sign Up" id="webform_submit_button_popup" data-default-text="Sign Up" data-submitting-text="Sending..." data-invalid-text="↑ You forgot some required fields" data-choose-list="↑ Choose a list" data-thanks="Thank you!" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</dialog>
+<button type="button" id="newsletter-popup-trigger" class="newsletter-popup-trigger" aria-haspopup="dialog" aria-controls="newsletter-popup" hidden>COUNT ME IN!</button>
