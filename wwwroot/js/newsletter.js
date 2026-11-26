@@ -329,24 +329,30 @@
 
                 var newsletterPopup = document.getElementById('newsletter-popup');
                 var popupTrigger = document.getElementById('newsletter-popup-trigger');
+                var popupCta = document.getElementById('newsletter-popup-cta');
                 var popupBackdrop = document.getElementById('newsletter-popup-backdrop');
                 var inlineNewsletter = document.getElementById('newsletter-form');
-                if (newsletterPopup && popupTrigger && popupBackdrop && typeof newsletterPopup.show === 'function') {
+                if (newsletterPopup && popupTrigger && popupCta && popupBackdrop && typeof newsletterPopup.show === 'function') {
                     var closeButton = newsletterPopup.querySelector('.newsletter-popup__close');
+                    var dismissButton = popupCta.querySelector('.newsletter-popup-cta__dismiss');
 
                     closeButton.addEventListener('click', function () {
                         newsletterPopup.close();
                     });
 
+                    dismissButton.addEventListener('click', function () {
+                        popupCta.hidden = true;
+                    });
+
                     popupTrigger.addEventListener('click', function () {
-                        popupTrigger.hidden = true;
+                        popupCta.hidden = true;
                         popupBackdrop.hidden = false;
                         newsletterPopup.show();
                     });
 
                     newsletterPopup.addEventListener('close', function () {
                         popupBackdrop.hidden = true;
-                        popupTrigger.hidden = false;
+                        popupCta.hidden = false;
                     });
 
                     newsletterPopup.addEventListener('click', function (event) {
@@ -364,7 +370,7 @@
                                 if (newsletterPopup.open) {
                                     newsletterPopup.close();
                                 }
-                                popupTrigger.hidden = false;
+                                popupCta.hidden = false;
                                 newsletterObserver.disconnect();
                             }
                         }, { rootMargin: '0px 0px 200px 0px' });
@@ -376,7 +382,7 @@
                         if (!hasShownNewsletterPopup && !newsletterPopup.open && !newsletterSectionReached) {
                             sessionStorage.setItem('newsletterPopupShown', 'true');
                             hasShownNewsletterPopup = true;
-                            popupTrigger.hidden = true;
+                            popupCta.hidden = true;
                             popupBackdrop.hidden = false;
                             newsletterPopup.show();
                         }
