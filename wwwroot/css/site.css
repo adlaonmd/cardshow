@@ -221,6 +221,19 @@ a.show-date-entry:hover{
     text-decoration: none;
 }
 
+a.ticket-badge,
+a.table-badge {
+    text-decoration: none;
+}
+
+a.ticket-badge:focus-visible,
+a.table-badge:focus-visible {
+    color: #fff;
+    text-decoration: none;
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
 .table-badge{
   display: table;
   background-color: #d41a32;
@@ -233,6 +246,7 @@ a.show-date-entry:hover{
   padding: 4px 12px;
   border-radius: 999px;
   margin: 6px auto 0;
+  text-decoration: none;
 }
 
 .badge-white{

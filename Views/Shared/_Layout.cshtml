@@ -28,14 +28,20 @@
         @if (nextShow is not null)
         {
             <a class="next-show-banner" href="@nextShow.vendorLink" target="_blank">
-                <span>NEXT SHOW: @nextShow.Show - @nextShow.Date.ToString("MMMM d")@if (nextShow.EndDate.HasValue){
-                    <text>-@nextShow.EndDate.Value.Day</text>
-                }, 
-                @if (nextShow.EndDate.HasValue)
+                <span>NEXT SHOW: @nextShow.Show -
+                @if (!string.IsNullOrEmpty(nextShow.DateDisplay))
                 {
-                    @nextShow.EndDate.Value.Year
-                } else {
-                    @nextShow.Date.Year
+                    @nextShow.DateDisplay
+                }
+                else
+                {
+                    @nextShow.Date.ToString("MMMM d")
+                    @if (nextShow.EndDate.HasValue)
+                    {
+                        <text>-@nextShow.EndDate.Value.Day</text>
+                    }
+                    <text>, </text>
+                    @(nextShow.EndDate.HasValue ? nextShow.EndDate.Value.Year : nextShow.Date.Year)
                 }
                 &#8594;</span>
             </a>

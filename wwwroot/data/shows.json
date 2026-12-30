@@ -226,5 +226,238 @@
     "vendorLink": null,
     "ticketLink": null,
     "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Brookhurst Community Center Anaheim",
+    "Date": "2027-01-22",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/January22ndOCCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Brookhurst Community Center Anaheim",
+    "Date": "2027-03-05",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/March5thOCCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Brookhurst Community Center Anaheim",
+    "Date": "2027-03-26",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/March26thOCCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Brookhurst Community Center Anaheim",
+    "Date": "2027-04-23",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/April23rdOCCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "OC Card Show",
+    "Location": "Brookhurst Community Center Anaheim",
+    "Date": "2027-05-21",
+    "EndDate": null,
+    "Tables": 65,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/OCCardShow1/May21stOCCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2027-04-03",
+    "EndDate": "2027-04-04",
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "NO TCG"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/April3rdAnd4thSDCardShowSPORTSONLY",
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2027-05-01",
+    "EndDate": null,
+    "DateDisplay": "May 2027 - TBA",
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": null,
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "SD Card Show",
+    "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
+    "Date": "2027-06-01",
+    "EndDate": null,
+    "DateDisplay": "June 2027 - TBA",
+    "Tables": 140,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": null,
+    "ticketLink": null,
+    "ticketFee": 5
+  },
+  {
+    "Show": "Portland Card Show",
+    "Location": "Lloyd Ballroom - Doubletree by Hilton Hotel Portland",
+    "Date": "2027-01-30",
+    "EndDate": "2027-01-31",
+    "Tables": 150,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/PortlandCardShow1/January30thAnd31stPortlandCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "Portland Card Show",
+    "Location": "Doubletree by Hilton Hotel Portland",
+    "Date": "2027-02-13",
+    "EndDate": null,
+    "Tables": 150,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/PortlandCardShow1/February13thPortlandCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "Portland Card Show",
+    "Location": "Wingspan Event & Conference Center",
+    "Date": "2027-03-13",
+    "EndDate": "2027-03-14",
+    "Tables": 200,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [],
+    "vendorLink": "https://www.cognitoforms.com/PortlandCardShow1/March13th14th2027PortlandCardShowMixed",
+    "ticketLink": "https://www.tickettailor.com/events/portlandcardshow",
+    "ticketFee": 0
+  },
+  {
+    "Show": "Portland Card Show",
+    "Location": "Doubletree by Hilton Hotel Portland",
+    "Date": "2027-03-27",
+    "EndDate": null,
+    "Tables": 150,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/PortlandCardShow1/March27thPortlandCardShowMixed",
+    "ticketLink": null,
+    "ticketFee": 0
+  },
+  {
+    "Show": "Portland Card Show",
+    "Location": "Doubletree by Hilton Hotel Portland",
+    "Date": "2027-04-24",
+    "EndDate": null,
+    "Tables": 150,
+    "Type": [
+      "Sports",
+      "TCG",
+      "Collectibles"
+    ],
+    "Tags": [
+      "Free Parking"
+    ],
+    "vendorLink": "https://www.cognitoforms.com/PortlandCardShow1/April24thPortlandCardShowMixed2",
+    "ticketLink": null,
+    "ticketFee": 0
   }
 ]

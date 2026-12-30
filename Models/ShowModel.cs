@@ -6,6 +6,7 @@ public class ShowModel
     public string Location { get; set; } = string.Empty;
     public DateOnly Date { get; set; }
     public DateOnly? EndDate { get; set; }
+    public string? DateDisplay { get; set; }
     public int Tables { get; set; }
     public List<string> Type { get; set; } = new();
     public List<string> Tags { get; set; } = new();
