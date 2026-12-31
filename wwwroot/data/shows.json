@@ -337,9 +337,8 @@
   {
     "Show": "SD Card Show",
     "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
-    "Date": "2027-05-01",
+    "Date": "2027-05-30",
     "EndDate": null,
-    "DateDisplay": "May 2027 - TBA",
     "Tables": 140,
     "Type": [
       "Sports",
@@ -349,16 +348,15 @@
     "Tags": [
       "Free Parking"
     ],
-    "vendorLink": null,
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/May30thSDCardShowMIXED",
     "ticketLink": null,
     "ticketFee": 5
   },
   {
     "Show": "SD Card Show",
     "Location": "Doubletree by Hilton Hotel San Diego Mission Valley",
-    "Date": "2027-06-01",
+    "Date": "2027-06-20",
     "EndDate": null,
-    "DateDisplay": "June 2027 - TBA",
     "Tables": 140,
     "Type": [
       "Sports",
@@ -368,7 +366,7 @@
     "Tags": [
       "Free Parking"
     ],
-    "vendorLink": null,
+    "vendorLink": "https://www.cognitoforms.com/SDCardShow1/June20thSDCardShowMIXED",
     "ticketLink": null,
     "ticketFee": 5
   },
